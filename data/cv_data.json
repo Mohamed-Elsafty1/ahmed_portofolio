@@ -1,0 +1,211 @@
+{
+  "personal": {
+    "name": "Ahmed Hegazy",
+    "headline": "Flutter Developer & Computer Science Student",
+    "bio": "Experienced in building cross-platform mobile apps with Flutter, Firebase, and REST APIs. Proven ability to design, develop, and deploy responsive applications through internships, academic projects, and personal initiatives.",
+    "location": "Baltim, Kafr Elsheikh, Egypt",
+    "phone": "+20 1091541856",
+    "email": "ahmedrady03@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ahmedradyhegazy",
+    "github": "https://github.com/Ahmed4r"
+  },
+  "education": [
+    {
+      "institution": "Pharos University",
+      "degree": "Bachelor of Science in Computer Science",
+      "location": "Alexandria, Egypt",
+      "period": "Sep 2022 – Jun 2026 (Expected)",
+      "icon": "🎓"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Flutter Developer Intern",
+      "company": "Route IT Training Center",
+      "location": "Alexandria, Egypt",
+      "period": "Jul 2024 – Oct 2024",
+      "icon": "💼",
+      "bullets": [
+        "Developed 5+ cross-platform apps with dynamic and responsive UIs using Flutter",
+        "Integrated REST APIs to fetch and post data, handling 1,000+ requests weekly",
+        "Applied state management patterns (Bloc, Provider) reducing app crashes by 20%",
+        "Implemented Firebase Authentication and Realtime Database with 99% uptime",
+        "Deployed and tested mobile applications across Android and iOS devices"
+      ]
+    }
+  ],
+  "skills": {
+    "languages": [
+      {
+        "name": "Dart",
+        "level": 90
+      },
+      {
+        "name": "Python",
+        "level": 70
+      },
+      {
+        "name": "Java",
+        "level": 60
+      },
+      {
+        "name": "C#",
+        "level": 50
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Flutter",
+        "level": 90
+      },
+      {
+        "name": "Firebase",
+        "level": 85
+      },
+      {
+        "name": "Bloc / Provider",
+        "level": 80
+      },
+      {
+        "name": "RESTful APIs",
+        "level": 85
+      }
+    ],
+    "tools": [
+      {
+        "name": "Git & GitHub",
+        "level": 85
+      },
+      {
+        "name": "Android Studio",
+        "level": 80
+      },
+      {
+        "name": "VS Code",
+        "level": 90
+      }
+    ],
+    "soft_skills": [
+      "Problem-Solving",
+      "Teamwork",
+      "Adaptability",
+      "Communication",
+      "Leadership",
+      "Time Management"
+    ]
+  },
+  "projects": [
+    {
+      "name": "BioSync AI",
+      "type": "Graduation Project",
+      "emoji": "🩺",
+      "description": "A smart healthcare app with AI-based risk prediction and personalized recommendations. Collects health data via a custom smart band (heart rate, steps, activity).",
+      "highlights": [
+        "500+ user health data points collected via BLE smart band",
+        "AI-based risk prediction & personalized recommendations",
+        "Firebase backend: Auth, Firestore, Storage, Cloud Functions",
+        "99% uptime on Firebase services"
+      ],
+      "tech": [
+        "Flutter",
+        "Firebase",
+        "BLE",
+        "AI"
+      ],
+      "github": "https://github.com/Ahmed4r",
+      "live": null,
+      "color": "#6C63FF"
+    },
+    {
+      "name": "E-Commerce App",
+      "type": "Training / Personal",
+      "emoji": "🛒",
+      "description": "A full-featured online store with authentication, product listings, cart & checkout, dark/light theming, and an admin dashboard for managing products and orders.",
+      "highlights": [
+        "Full cart & checkout flow with Firebase backend",
+        "Dark / Light mode theming support",
+        "Admin dashboard for product & order management",
+        "Real-time Firestore updates"
+      ],
+      "tech": [
+        "Flutter",
+        "Firebase",
+        "REST API"
+      ],
+      "github": "https://github.com/Ahmed4r",
+      "live": null,
+      "color": "#FF6584"
+    },
+    {
+      "name": "Movies App",
+      "type": "Team Project – Route Training",
+      "emoji": "🎬",
+      "description": "A collaborative movies application fetching 1,000+ titles from an external API, featuring search, filtering, paging, and caching.",
+      "highlights": [
+        "1,000+ movie titles from external API",
+        "Search, filtering, pagination & caching",
+        "40% reduction in API calls via caching",
+        "Responsive layouts across devices"
+      ],
+      "tech": [
+        "Flutter",
+        "REST API"
+      ],
+      "github": "https://github.com/Ahmed4r",
+      "live": null,
+      "color": "#43B89C"
+    },
+    {
+      "name": "Quran MP3 App",
+      "type": "Personal Project",
+      "emoji": "📖",
+      "description": "Streams and downloads 200+ audio surahs from the Quran reciters API, with Google Sign-In, local favorites, and offline playback.",
+      "highlights": [
+        "200+ audio surahs via Quran API",
+        "Google Sign-In & Firebase Authentication",
+        "Offline playback & local favorites",
+        "25% improvement in user retention"
+      ],
+      "tech": [
+        "Flutter",
+        "Firebase",
+        "Audio Streaming"
+      ],
+      "github": "https://github.com/Ahmed4r",
+      "live": null,
+      "color": "#F7C59F"
+    },
+    {
+      "name": "Weather App",
+      "type": "Personal Project",
+      "emoji": "🌤️",
+      "description": "Cross-platform weather app using OpenWeather API with Cubit/Bloc state management, 5-day forecasts, dynamic charts, and Lottie animations.",
+      "highlights": [
+        "OpenWeather API integration",
+        "Bloc/Cubit for state management",
+        "5-day forecast with dynamic charts",
+        "Day/Night theme switch with Lottie animations"
+      ],
+      "tech": [
+        "Flutter",
+        "REST API",
+        "Bloc"
+      ],
+      "github": "https://github.com/Ahmed4r",
+      "live": null,
+      "color": "#4ECDC4"
+    }
+  ],
+  "accomplishments": [
+    {
+      "icon": "🏆",
+      "title": "ECPC 2024 Qualification",
+      "detail": "Ranked 95th out of 146 teams in Egyptian Collegiate Programming Contest – Day 3, 2024"
+    },
+    {
+      "icon": "📱",
+      "title": "Flutter Experience",
+      "detail": "1+ year of Flutter development across internships, academic and personal projects"
+    }
+  ]
+}
